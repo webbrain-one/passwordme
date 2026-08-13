@@ -1,3 +1,5 @@
+
+
 <img align="center" width="800px" width="400px" src="./assets/img/logo.png">
 
 # PasswordME
@@ -32,7 +34,7 @@ And now imagine if your only "good" password was leaked in some database. I thin
 - [x] Passwords Repository
 - [x] Save just-generated password 
 - [x] React GUI v2
-- [ ] PasswordME CLI v1
+- [x] PasswordME CLI v1
 
 ## Installing 
 ```
